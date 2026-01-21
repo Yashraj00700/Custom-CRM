@@ -1,0 +1,108 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  ADMIN
+  EMPLOYEE
+  HR
+}
+
+enum TaskStatus {
+  PENDING
+  IN_PROGRESS
+  COMPLETED
+  OVERDUE
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  name      String?
+  role      Role     @default(EMPLOYEE)
+  points    Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  tasks          Task[]      @relation("AssignedTasks")
+  rewardsReceived RewardLog[] @relation("UserRewards")
+  rewardsApproved RewardLog[] @relation("ApprovedRewards")
+  notifications   Notification[]
+  activities      Activity[]
+}
+
+model Customer {
+  id           String   @id @default(uuid())
+  name         String
+  email        String?
+  phone        String?
+  status       String   @default("Lead") // Lead, Prospect, Customer, Churned
+  journeyStage String   @default("Awareness") // Awareness, Consideration, Decision, Retention
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Reward {
+  id          String   @id @default(uuid())
+  title       String
+  description String?
+  points      Int
+  criteria    String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  logs RewardLog[]
+}
+
+model RewardLog {
+  id          String   @id @default(uuid())
+  userId      String
+  rewardId    String
+  approvedById String?
+  timestamp   DateTime @default(now())
+
+  user       User   @relation("UserRewards", fields: [userId], references: [id])
+  reward     Reward @relation(fields: [rewardId], references: [id])
+  approvedBy User?  @relation("ApprovedRewards", fields: [approvedById], references: [id])
+}
+
+model Task {
+  id          String     @id @default(uuid())
+  title       String
+  description String?
+  assignedToId String?
+  status      TaskStatus @default(PENDING)
+  dueDate     DateTime?
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+
+  assignedTo User? @relation("AssignedTasks", fields: [assignedToId], references: [id])
+}
+
+model Notification {
+  id        String   @id @default(uuid())
+  userId    String
+  title     String
+  message   String
+  type      String   @default("info") // info, success, warning, error
+  read      Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+}
+
+model Activity {
+  id        String   @id @default(uuid())
+  userId    String
+  action    String
+  details   String?
+  entityId  String?
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id])
+}

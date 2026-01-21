@@ -88,4 +88,10 @@ Scale your CRM with a modern, decoupled tech stack:
 ![CodeRabbit Pull Request Reviews](https://img.shields.io/coderabbit/prs/github/Yashraj00700/Yashraj00700?utm_source=oss&utm_medium=github&utm_campaign=Yashraj00700%2FYashraj00700&labelColor=171717&color=FF570A&link=https%3A%2F%2Fcoderabbit.ai&label=CodeRabbit+Reviews)
 ---
 
+## 🤝 Acknowledgments
+
+- Built with **Antigravity** AI assistant.
+- Design inspired by modern CRM dashboards.
+- Visuals powered by AI generation.
+
 Developed with ❤️ and AI-enhanced documentation.

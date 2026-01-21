@@ -88,4 +88,10 @@ Scale your CRM with a modern, decoupled tech stack:
 
 ---
 
+## 🤝 Acknowledgments
+
+- Built with **Antigravity** AI assistant.
+- Design inspired by modern CRM dashboards.
+- Visuals powered by AI generation.
+
 Developed with ❤️ and AI-enhanced documentation.

@@ -85,7 +85,7 @@ Scale your CRM with a modern, decoupled tech stack:
 - [Design Doc](design%20doc.rtf)
 - [PRD - Custom CRM](Custom%20Crm%20With%20Employee%20Reward%20System%20–%20Prd.pdf)
 - [Tech Stack](tech%20stack.rtf)
-
+![CodeRabbit Pull Request Reviews](https://img.shields.io/coderabbit/prs/github/Yashraj00700/Yashraj00700?utm_source=oss&utm_medium=github&utm_campaign=Yashraj00700%2FYashraj00700&labelColor=171717&color=FF570A&link=https%3A%2F%2Fcoderabbit.ai&label=CodeRabbit+Reviews)
 ---
 
 Developed with ❤️ and AI-enhanced documentation.

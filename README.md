@@ -1,89 +1,91 @@
 # Customer Journey CRM & Employee Reward System
 
-Welcome to the **Customer Journey CRM**, a modern, high-performance platform designed to track customer interactions and incentivize team performance.
-
-## 🌟 Project Overview
-
-This CRM is built with a focus on **Visual Customer Journeys**, **Advanced Analytics**, and a unique **Employee Reward System**. It provides a premium experience for sales teams, account managers, and executives.
-
-![CRM Mindmap](docs/images/crm_mindmap.png)
+Welcome to the **Customer Journey CRM**, a premium, high-performance platform designed to track customer interactions and incentivize team performance with professional-grade AI visuals and documentation.
 
 ---
 
-## 🚀 Key Features
+## 📸 AI-Generated Mindmaps & Explanation Images
 
-### 🛤️ Customer Journey Mapping
-Visualize every stage of the customer lifecycle—from lead generation to retention. Identify friction points and optimize communication flows.
+This project includes custom AI-generated high-resolution visuals to aid in understanding the system's core value and architecture.
 
-![Customer Journey Flow](docs/images/customer_journey_flow.png)
+````carousel
+![CRM Mindmap](docs/images/crm_mindmap.png)
+<!-- slide -->
+![Architecture Diagram](docs/images/crm_architecture.png)
+<!-- slide -->
+![Customer Journey Path](docs/images/customer_journey_flow.png)
+<!-- slide -->
+![Reward Logic](docs/images/employee_reward_system.png)
+````
 
-### 📊 Advanced Analytics & KPIs
-Real-time dashboards providing deep insights into conversion trends, revenue summaries, and engagement scores.
+---
 
-### 🏆 Employee Reward System
-A gamified experience for your team. Track performance, grant badges, and manage point-based rewards to boost productivity.
+## 🛤️ Visualizing the Customer Journey
+Provide a comprehensive, modern, and interactive CRM dashboard for tracking customer interactions, journeys, tasks, analytics, and workflows.
 
-![Employee Reward logic](docs/images/employee_reward_system.png)
+### Journey Stages
+- **Awareness**: Initial touchpoints and brand discovery.
+- **Consideration**: Engagement with marketing materials and sales inquiry.
+- **Conversion**: The transition from lead to active customer.
+- **Retention**: Ongoing support, success stories, and renewals.
 
-### 📅 Task & Workflow Management
-Automated workflow sequences and scheduled assignments to ensure no follow-up is ever missed.
+---
+
+## 🏆 Employee Reward System
+Boost team productivity with our integrated gamification engine.
+- **Goal Recognition**: Celebrate milestones and performance.
+- **Performance Badges**: Grant visual badges for exceptional work.
+- **Points & Leaderboards**: Foster healthy competition among sales reps and account managers.
+
+---
+
+## 📊 Advanced Analytics
+Actionable insights driven by real-time data:
+- **KPI Cards**: Total Leads, Conversion rates, and Revenue summaries.
+- **Engagement Scorecards**: Track how well your team interacts with customers.
+- **Trend Analysis**: Bar and line charts for historical performance tracking.
 
 ---
 
 ## 🏗️ Technical Architecture
-
-The project follows a modern full-stack architecture designed for scalability and real-time responsiveness.
-
-![Architecture Diagram](docs/images/crm_architecture.png)
-
-- **Frontend**: React 18, Vite, TailwindCSS, TypeScript.
-- **Backend**: NestJS (Node.js framework), Prisma ORM.
-- **Database**: PostgreSQL.
-- **Real-time**: Socket.io for live updates and notifications.
-- **Authentication**: JWT-based identity management.
+Scale your CRM with a modern, decoupled tech stack:
+- **Frontend**: React 18 / Vite / TailwindCSS / TypeScript.
+- **Backend**: NestJS framework for high-performance Node.js APIs.
+- **Database**: PostgreSQL with Prisma ORM for type-safe data access.
+- **Real-time**: Socket.io for notifications and live dashboard updates.
 
 ---
 
-## 🛠️ Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 - Node.js (v18+)
-- Docker (for database)
-- PostgreSQL
+- Docker (optional, but recommended for DB)
 
 ### Installation
 
-1. **Clone the repository**
-   ```bash
-   git clone <your-repo-url>
-   cd crm
-   ```
-
-2. **Backend Setup**
+1. **Backend**
    ```bash
    cd backend
    npm install
-   # Create .env and update DATABASE_URL
    npx prisma generate
-   npx prisma db push
    npm run start:dev
    ```
 
-3. **Frontend Setup**
+2. **Frontend**
    ```bash
-   cd ../frontend
+   cd frontend
    npm install
    npm run dev
    ```
 
 ---
 
-## 📄 Documentation
-
-- [Design Specification Document](design%20doc.rtf)
-- [PRD - Custom CRM with Employee Reward System](Custom%20Crm%20With%20Employee%20Reward%20System%20–%20Prd.pdf)
-- [Tech Stack Details](tech%20stack.rtf)
+## 📄 Reference Documents
+- [Design Doc](design%20doc.rtf)
+- [PRD - Custom CRM](Custom%20Crm%20With%20Employee%20Reward%20System%20–%20Prd.pdf)
+- [Tech Stack](tech%20stack.rtf)
 
 ---
 
-Developed with ❤️ and AI enhancement.
+Developed with ❤️ and AI-enhanced documentation.
